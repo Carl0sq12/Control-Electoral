@@ -115,6 +115,45 @@ class AuthDatasource {
     }
   }
 
+  /// Confirma la recuperación de contraseña usando el userId + secret que
+  /// Appwrite envía en el enlace del correo (parámetros de query). Al igual
+  /// que con la verificación de correo, no necesitamos una página web
+  /// desplegada: el usuario copia el enlace completo del correo y lo pega
+  /// en la app, que extrae userId/secret y llama a este método.
+  ///
+  /// Este es un endpoint público de Appwrite (account/recovery), no
+  /// requiere sesión activa, así que solo está sujeto al rate limit
+  /// general de Appwrite para este endpoint — la limitación que ya
+  /// aceptamos como parte del flujo 100% nativo sin deploy.
+  Future<void> confirmPasswordRecovery({
+    required String userId,
+    required String secret,
+    required String password,
+  }) async {
+    try {
+      await _account.updateRecovery(
+        userId: userId,
+        secret: secret,
+        password: password,
+      );
+    } on AppwriteException catch (e) {
+      if (e.code == 401) {
+        throw AppwriteAuthException(
+          'El enlace de recuperación es inválido o ya expiró. Solicita uno nuevo.',
+          401,
+        );
+      }
+      if (e.code == 429) {
+        throw AppwriteServerException(
+          'Demasiados intentos. Espera unos minutos e inténtalo de nuevo.',
+          429,
+        );
+      }
+      throw AppwriteServerException(
+          e.message ?? 'Error al restablecer la contraseña', e.code);
+    }
+  }
+
   Future<void> updateMustChangePassword(String userId, bool value) async {
     try {
       await _databases.updateDocument(

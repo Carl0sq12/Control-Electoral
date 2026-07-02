@@ -150,12 +150,20 @@ class _LoginScreenState extends ConsumerState<LoginScreen> {
                       const Gap(8),
 
                       // Recuperar contraseña
-                      // Recuperar contraseña
                       Align(
                         alignment: Alignment.centerRight,
                         child: TextButton(
                           onPressed: () => _mostrarRecuperacion(context),
                           child: const Text('¿Olvidaste tu contraseña?'),
+                        ),
+                      ),
+                      Align(
+                        alignment: Alignment.centerRight,
+                        child: TextButton(
+                          onPressed: () =>
+                              context.push(AppRoutes.resetPassword),
+                          child:
+                              const Text('Ya tengo un enlace de recuperación'),
                         ),
                       ),
                       Align(

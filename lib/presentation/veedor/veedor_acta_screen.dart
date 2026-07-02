@@ -271,14 +271,18 @@ class _VeedorActaScreenState extends ConsumerState<VeedorActaScreen> {
         syncPendiente: false,
       );
       try {
-        await ref.read(actasRepositoryProvider).updateActa(
+        final result = await ref.read(actasRepositoryProvider).updateActa(
               actaActualizada,
               nuevaFoto: _fotoFile,
             );
         if (mounted) {
           ScaffoldMessenger.of(context).showSnackBar(
-            const SnackBar(
-              content: Text('Acta corregida exitosamente'),
+            SnackBar(
+              content: Text(
+                result.syncPendiente
+                    ? 'Corrección guardada localmente. Se sincronizará al recuperar conexión.'
+                    : 'Acta corregida exitosamente',
+              ),
               backgroundColor: AppTheme.success,
             ),
           );

@@ -25,9 +25,14 @@ class ActasRepositoryImpl implements ActasRepository {
   @override
   Future<List<Acta>> getActasByMesa(String mesaId) async {
     try {
-      return await _remote.getActasByMesa(mesaId);
-    } on AppwriteServerException catch (e) {
-      throw ServerFailure(e.message);
+      final actas = await _remote.getActasByMesa(mesaId);
+      await _local.cacheActasForMesa(mesaId, actas);
+      return actas;
+    } catch (e) {
+      final cached = await _local.getCachedActasByMesa(mesaId);
+      if (cached.isNotEmpty) return cached;
+      if (e is AppwriteServerException) throw ServerFailure(e.message);
+      throw ServerFailure(e.toString());
     }
   }
 
@@ -43,9 +48,17 @@ class ActasRepositoryImpl implements ActasRepository {
   @override
   Future<Acta?> getActaByMesaTipo(String mesaId, TipoActa tipo) async {
     try {
-      return await _remote.getActaByMesaTipo(mesaId, tipo);
-    } on AppwriteServerException catch (e) {
-      throw ServerFailure(e.message);
+      final acta = await _remote.getActaByMesaTipo(mesaId, tipo);
+      if (acta != null) {
+        await _local.cacheActa(acta);
+        return acta;
+      }
+      return await _local.getCachedActaByMesaTipo(mesaId, tipo);
+    } catch (e) {
+      final cached = await _local.getCachedActaByMesaTipo(mesaId, tipo);
+      if (cached != null) return cached;
+      if (e is AppwriteServerException) throw ServerFailure(e.message);
+      throw ServerFailure(e.toString());
     }
   }
 
@@ -53,6 +66,7 @@ class ActasRepositoryImpl implements ActasRepository {
   Future<Acta> createActa(Acta acta, File fotoFile) async {
     try {
       final creada = await _remote.createActa(acta, fotoFile);
+      await _local.cacheActa(creada);
       await _actualizarProgresoMesa(acta.mesaId);
       return creada;
     } on AppwriteServerException catch (e) {
@@ -64,10 +78,54 @@ class ActasRepositoryImpl implements ActasRepository {
   Future<Acta> updateActa(Acta acta, {File? nuevaFoto}) async {
     try {
       final actualizada = await _remote.updateActa(acta, nuevaFoto: nuevaFoto);
+      await _local.cacheActa(actualizada);
       await _actualizarProgresoMesa(acta.mesaId);
       return actualizada;
-    } on AppwriteServerException catch (e) {
-      throw ServerFailure(e.message);
+    } catch (e) {
+      final pendingId = acta.id.isNotEmpty
+          ? acta.id
+          : 'offline_${DateTime.now().millisecondsSinceEpoch}';
+      final pendiente = Acta(
+        id: pendingId,
+        mesaId: acta.mesaId,
+        tipo: acta.tipo,
+        totalSufragantes: acta.totalSufragantes,
+        votosNulos: acta.votosNulos,
+        votosBlancos: acta.votosBlancos,
+        votosDetalle: acta.votosDetalle,
+        fotoFileId: acta.fotoFileId,
+        latitud: acta.latitud,
+        longitud: acta.longitud,
+        registradaPor: acta.registradaPor,
+        estado: acta.estado,
+        syncPendiente: true,
+        registradaEn: acta.registradaEn ?? DateTime.now(),
+      );
+
+      try {
+        await _local.saveActa(
+          id: pendingId,
+          mesaId: acta.mesaId,
+          tipo: acta.tipo,
+          totalSufragantes: acta.totalSufragantes,
+          votosNulos: acta.votosNulos,
+          votosBlancos: acta.votosBlancos,
+          votosDetalle: acta.votosDetalle,
+          fotoPath: nuevaFoto?.path,
+          latitud: acta.latitud,
+          longitud: acta.longitud,
+          registradaPor: acta.registradaPor,
+          estado: acta.estado,
+        );
+        await _local.cacheActa(pendiente, syncPendiente: true);
+        return pendiente;
+      } catch (localError) {
+        if (e is AppwriteServerException) throw ServerFailure(e.message);
+        throw ServerFailure(
+          'No se pudo corregir el acta en línea ni guardarla localmente: '
+          '$localError',
+        );
+      }
     }
   }
 
@@ -99,21 +157,20 @@ class ActasRepositoryImpl implements ActasRepository {
     }
   }
 
-@override
+  @override
   Future<void> syncActasPendientes() async {
     final pending = await _local.getPendingActas();
     for (final row in pending) {
       try {
-        final votos = LocalDbDatasource.parseVotosDetalle(
-            row['votos_detalle'] as String);
+        final votos =
+            LocalDbDatasource.parseVotosDetalle(row['votos_detalle'] as String);
         final tipo =
             row['tipo'] == 'alcalde' ? TipoActa.alcalde : TipoActa.prefecto;
         final mesaId = row['mesa_id'] as String;
 
         final fotoPath = row['foto_path'] as String?;
-        if (fotoPath == null) continue;
-        final fotoFile = File(fotoPath);
-        if (!fotoFile.existsSync()) continue;
+        final fotoFile = fotoPath == null ? null : File(fotoPath);
+        if (fotoPath != null && !fotoFile!.existsSync()) continue;
 
         // Manejo de conflicto: puede que otro dispositivo (ej. el
         // coordinador de recinto) haya registrado o corregido esta misma
@@ -140,8 +197,11 @@ class ActasRepositoryImpl implements ActasRepository {
             estado: EstadoActa.corregida,
             syncPendiente: false,
           );
-          await _remote.updateActa(actaActualizada, nuevaFoto: fotoFile);
+          final sincronizada =
+              await _remote.updateActa(actaActualizada, nuevaFoto: fotoFile);
+          await _local.cacheActa(sincronizada);
         } else {
+          if (fotoFile == null) continue;
           final acta = Acta(
             id: '',
             mesaId: mesaId,
@@ -156,7 +216,8 @@ class ActasRepositoryImpl implements ActasRepository {
             estado: EstadoActa.borrador,
             syncPendiente: true,
           );
-          await _remote.createActa(acta, fotoFile);
+          final sincronizada = await _remote.createActa(acta, fotoFile);
+          await _local.cacheActa(sincronizada);
         }
 
         await _actualizarProgresoMesa(mesaId);

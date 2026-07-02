@@ -27,6 +27,13 @@ class _FakeAuthRepository implements AuthRepository {
   Future<void> sendPasswordRecovery(String email) async {}
 
   @override
+  Future<void> confirmPasswordRecovery({
+    required String userId,
+    required String secret,
+    required String password,
+  }) async {}
+
+  @override
   Future<void> updateMustChangePassword(String userId, bool value) async {}
 }
 

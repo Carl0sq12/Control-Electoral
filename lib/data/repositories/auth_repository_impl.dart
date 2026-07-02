@@ -63,6 +63,25 @@ class AuthRepositoryImpl implements AuthRepository {
   }
 
   @override
+  Future<void> confirmPasswordRecovery({
+    required String userId,
+    required String secret,
+    required String password,
+  }) async {
+    try {
+      await _datasource.confirmPasswordRecovery(
+        userId: userId,
+        secret: secret,
+        password: password,
+      );
+    } on AppwriteAuthException catch (e) {
+      throw AuthFailure(e.message);
+    } on AppwriteServerException catch (e) {
+      throw ServerFailure(e.message);
+    }
+  }
+
+  @override
   Future<void> updateMustChangePassword(String userId, bool value) async {
     try {
       await _datasource.updateMustChangePassword(userId, value);

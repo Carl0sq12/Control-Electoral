@@ -7,6 +7,7 @@ import 'package:control_electoral/providers/auth_provider.dart';
 import 'package:control_electoral/presentation/auth/login_screen.dart';
 import 'package:control_electoral/presentation/auth/change_password_screen.dart';
 import 'package:control_electoral/presentation/auth/verify_email_screen.dart';
+import 'package:control_electoral/presentation/auth/reset_password_screen.dart';
 import 'package:control_electoral/presentation/provincial/provincial_dashboard.dart';
 import 'package:control_electoral/presentation/recinto/recinto_dashboard.dart';
 import 'package:control_electoral/presentation/veedor/veedor_dashboard.dart';
@@ -21,11 +22,16 @@ final routerProvider = Provider<GoRouter>((ref) {
     redirect: (context, state) {
       final isLogin = state.matchedLocation == AppRoutes.login;
       final isVerifyEmail = state.matchedLocation == AppRoutes.verifyEmail;
+      final isResetPassword =
+          state.matchedLocation == AppRoutes.resetPassword;
       final isChangePassword =
           state.matchedLocation == AppRoutes.changePassword;
       final isLoading = state.matchedLocation == AppRoutes.loading;
 
-      if (isVerifyEmail) return null;
+      // Estas rutas son accesibles sin sesión activa (llegan desde un
+      // enlace de correo pegado manualmente por el usuario) y no deben
+      // ser interceptadas por la lógica de auth.
+      if (isVerifyEmail || isResetPassword) return null;
 
       return switch (authState) {
         AuthInitial() => isLoading ? null : AppRoutes.loading,
@@ -56,6 +62,13 @@ final routerProvider = Provider<GoRouter>((ref) {
       GoRoute(
         path: AppRoutes.verifyEmail,
         builder: (_, state) => VerifyEmailScreen(
+          userId: state.uri.queryParameters['userId'],
+          secret: state.uri.queryParameters['secret'],
+        ),
+      ),
+      GoRoute(
+        path: AppRoutes.resetPassword,
+        builder: (_, state) => ResetPasswordScreen(
           userId: state.uri.queryParameters['userId'],
           secret: state.uri.queryParameters['secret'],
         ),

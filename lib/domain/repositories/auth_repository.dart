@@ -8,5 +8,10 @@ abstract class AuthRepository {
   Future<UserProfile?> getCurrentUser();
   Future<void> changePassword(String newPassword, {String? oldPassword});
   Future<void> sendPasswordRecovery(String email);
+  Future<void> confirmPasswordRecovery({
+    required String userId,
+    required String secret,
+    required String password,
+  });
   Future<void> updateMustChangePassword(String userId, bool value);
 }

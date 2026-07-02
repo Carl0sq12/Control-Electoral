@@ -258,7 +258,7 @@ PROVINCIA=Pichincha
 DEFAULT_PASSWORD=Ecuador2026
 APPWRITE_ACCOUNT_VERIFICATION_URL=https://example.com/verify
 APPWRITE_PASSWORD_RECOVERY_URL=
-SHARPNESS_THRESHOLD=150.0
+SHARPNESS_THRESHOLD=100.0
 EMAIL_SUFFIX=@electoral.ec
 APPWRITE_API_KEY=standard_7778bcfd865a895d722beb724272e745e90ec1b2de5a9ac555fbbfafc1f280ae578ab8c1e40b94c34c17f8765ad7527dfaddd6e28e6c32caee69bff53a69bed5651d8ee021bad529cf1f7ae2b16b617e2d633d1ce6ca320f8b4575766eedaeec53c09d246f067e9009466703552bd731e80d3b64deb8edee39adba3bd6e4377d
 
@@ -268,7 +268,7 @@ APPWRITE_API_KEY=standard_7778bcfd865a895d722beb724272e745e90ec1b2de5a9ac555fbbf
 📄 ARCHIVO: .flutter-plugins-dependencies
 ================================================
 
-{"info":"This is a generated file; do not edit or check into version control.","plugins":{"ios":[{"name":"camera_avfoundation","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\camera_avfoundation-0.9.23+2\\\\","native_build":true,"dependencies":[],"dev_dependency":false},{"name":"connectivity_plus","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\connectivity_plus-6.1.5\\\\","native_build":true,"dependencies":[],"dev_dependency":false},{"name":"device_info_plus","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\device_info_plus-10.1.2\\\\","native_build":true,"dependencies":[],"dev_dependency":false},{"name":"flutter_secure_storage","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\flutter_secure_storage-9.2.4\\\\","native_build":true,"dependencies":[],"dev_dependency":false},{"name":"flutter_web_auth_2","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\flutter_web_auth_2-5.0.3\\\\","native_build":true,"dependencies":[],"dev_dependency":false},{"name":"geolocator_apple","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\geolocator_apple-2.3.14\\\\","shared_darwin_source":true,"native_build":true,"dependencies":[],"dev_dependency":false},{"name":"image_picker_ios","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\image_picker_ios-0.8.13+6\\\\","native_build":true,"dependencies":[],"dev_dependency":false},{"name":"package_info_plus","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\package_info_plus-8.3.1\\\\","native_build":true,"dependencies":[],"dev_dependency":false},{"name":"path_provider_foundation","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\path_provider_foundation-2.6.0\\\\","native_build":false,"dependencies":[],"dev_dependency":false},{"name":"permission_handler_apple","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\permission_handler_apple-9.4.10\\\\","native_build":true,"dependencies":[],"dev_dependency":false},{"name":"shared_preferences_foundation","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\shared_preferences_foundation-2.5.6\\\\","shared_darwin_source":true,"native_build":true,"dependencies":[],"dev_dependency":false},{"name":"sqflite_darwin","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\sqflite_darwin-2.4.2\\\\","shared_darwin_source":true,"native_build":true,"dependencies":[],"dev_dependency":false},{"name":"url_launcher_ios","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\url_launcher_ios-6.4.1\\\\","native_build":true,"dependencies":[],"dev_dependency":false}],"android":[{"name":"camera_android_camerax","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\camera_android_camerax-0.6.30\\\\","native_build":true,"dependencies":[],"dev_dependency":false},{"name":"connectivity_plus","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\connectivity_plus-6.1.5\\\\","native_build":true,"dependencies":[],"dev_dependency":false},{"name":"device_info_plus","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\device_info_plus-10.1.2\\\\","native_build":true,"dependencies":[],"dev_dependency":false},{"name":"flutter_plugin_android_lifecycle","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\flutter_plugin_android_lifecycle-2.0.35\\\\","native_build":true,"dependencies":[],"dev_dependency":false},{"name":"flutter_secure_storage","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\flutter_secure_storage-9.2.4\\\\","native_build":true,"dependencies":[],"dev_dependency":false},{"name":"flutter_web_auth_2","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\flutter_web_auth_2-5.0.3\\\\","native_build":true,"dependencies":[],"dev_dependency":false},{"name":"geolocator_android","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\geolocator_android-4.6.2\\\\","native_build":true,"dependencies":[],"dev_dependency":false},{"name":"image_picker_android","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\image_picker_android-0.8.13+17\\\\","native_build":true,"dependencies":["flutter_plugin_android_lifecycle"],"dev_dependency":false},{"name":"jni","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\jni-1.0.0\\\\","native_build":true,"dependencies":[],"dev_dependency":false},{"name":"jni_flutter","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\jni_flutter-1.0.1\\\\","native_build":true,"dependencies":["jni"],"dev_dependency":false},{"name":"package_info_plus","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\package_info_plus-8.3.1\\\\","native_build":true,"dependencies":[],"dev_dependency":false},{"name":"path_provider_android","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\path_provider_android-2.3.1\\\\","native_build":false,"dependencies":["jni","jni_flutter"],"dev_dependency":false},{"name":"permission_handler_android","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\permission_handler_android-12.1.0\\\\","native_build":true,"dependencies":[],"dev_dependency":false},{"name":"shared_preferences_android","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\shared_preferences_android-2.4.23\\\\","native_build":true,"dependencies":[],"dev_dependency":false},{"name":"sqflite_android","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\sqflite_android-2.4.2+3\\\\","native_build":true,"dependencies":[],"dev_dependency":false},{"name":"url_launcher_android","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\url_launcher_android-6.3.30\\\\","native_build":true,"dependencies":[],"dev_dependency":false}],"macos":[{"name":"connectivity_plus","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\connectivity_plus-6.1.5\\\\","native_build":true,"dependencies":[],"dev_dependency":false},{"name":"desktop_webview_window","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\desktop_webview_window-0.3.0\\\\","native_build":true,"dependencies":[],"dev_dependency":false},{"name":"device_info_plus","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\device_info_plus-10.1.2\\\\","native_build":true,"dependencies":[],"dev_dependency":false},{"name":"file_selector_macos","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\file_selector_macos-0.9.5\\\\","native_build":true,"dependencies":[],"dev_dependency":false},{"name":"flutter_secure_storage_macos","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\flutter_secure_storage_macos-3.1.3\\\\","native_build":true,"dependencies":[],"dev_dependency":false},{"name":"flutter_web_auth_2","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\flutter_web_auth_2-5.0.3\\\\","native_build":true,"dependencies":["desktop_webview_window","window_to_front"],"dev_dependency":false},{"name":"geolocator_apple","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\geolocator_apple-2.3.14\\\\","shared_darwin_source":true,"native_build":true,"dependencies":[],"dev_dependency":false},{"name":"image_picker_macos","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\image_picker_macos-0.2.2+1\\\\","native_build":false,"dependencies":["file_selector_macos"],"dev_dependency":false},{"name":"package_info_plus","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\package_info_plus-8.3.1\\\\","native_build":true,"dependencies":[],"dev_dependency":false},{"name":"path_provider_foundation","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\path_provider_foundation-2.6.0\\\\","native_build":false,"dependencies":[],"dev_dependency":false},{"name":"shared_preferences_foundation","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\shared_preferences_foundation-2.5.6\\\\","shared_darwin_source":true,"native_build":true,"dependencies":[],"dev_dependency":false},{"name":"sqflite_darwin","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\sqflite_darwin-2.4.2\\\\","shared_darwin_source":true,"native_build":true,"dependencies":[],"dev_dependency":false},{"name":"url_launcher_macos","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\url_launcher_macos-3.2.5\\\\","native_build":true,"dependencies":[],"dev_dependency":false},{"name":"window_to_front","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\window_to_front-0.0.4\\\\","native_build":true,"dependencies":[],"dev_dependency":false}],"linux":[{"name":"connectivity_plus","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\connectivity_plus-6.1.5\\\\","native_build":false,"dependencies":[],"dev_dependency":false},{"name":"desktop_webview_window","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\desktop_webview_window-0.3.0\\\\","native_build":true,"dependencies":[],"dev_dependency":false},{"name":"device_info_plus","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\device_info_plus-10.1.2\\\\","native_build":false,"dependencies":[],"dev_dependency":false},{"name":"file_selector_linux","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\file_selector_linux-0.9.4\\\\","native_build":true,"dependencies":[],"dev_dependency":false},{"name":"flutter_secure_storage_linux","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\flutter_secure_storage_linux-1.2.3\\\\","native_build":true,"dependencies":[],"dev_dependency":false},{"name":"flutter_web_auth_2","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\flutter_web_auth_2-5.0.3\\\\","native_build":false,"dependencies":["desktop_webview_window","window_to_front"],"dev_dependency":false},{"name":"image_picker_linux","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\image_picker_linux-0.2.2\\\\","native_build":false,"dependencies":["file_selector_linux"],"dev_dependency":false},{"name":"jni","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\jni-1.0.0\\\\","native_build":true,"dependencies":[],"dev_dependency":false},{"name":"package_info_plus","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\package_info_plus-8.3.1\\\\","native_build":false,"dependencies":[],"dev_dependency":false},{"name":"path_provider_linux","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\path_provider_linux-2.2.2\\\\","native_build":false,"dependencies":[],"dev_dependency":false},{"name":"shared_preferences_linux","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\shared_preferences_linux-2.4.1\\\\","native_build":false,"dependencies":["path_provider_linux"],"dev_dependency":false},{"name":"url_launcher_linux","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\url_launcher_linux-3.2.2\\\\","native_build":true,"dependencies":[],"dev_dependency":false},{"name":"window_to_front","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\window_to_front-0.0.4\\\\","native_build":true,"dependencies":[],"dev_dependency":false}],"windows":[{"name":"connectivity_plus","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\connectivity_plus-6.1.5\\\\","native_build":true,"dependencies":[],"dev_dependency":false},{"name":"desktop_webview_window","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\desktop_webview_window-0.3.0\\\\","native_build":true,"dependencies":[],"dev_dependency":false},{"name":"device_info_plus","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\device_info_plus-10.1.2\\\\","native_build":false,"dependencies":[],"dev_dependency":false},{"name":"file_selector_windows","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\file_selector_windows-0.9.3+5\\\\","native_build":true,"dependencies":[],"dev_dependency":false},{"name":"flutter_secure_storage_windows","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\flutter_secure_storage_windows-3.1.2\\\\","native_build":true,"dependencies":[],"dev_dependency":false},{"name":"flutter_web_auth_2","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\flutter_web_auth_2-5.0.3\\\\","native_build":false,"dependencies":["desktop_webview_window","window_to_front"],"dev_dependency":false},{"name":"geolocator_windows","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\geolocator_windows-0.2.5\\\\","native_build":true,"dependencies":[],"dev_dependency":false},{"name":"image_picker_windows","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\image_picker_windows-0.2.2\\\\","native_build":false,"dependencies":["file_selector_windows"],"dev_dependency":false},{"name":"jni","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\jni-1.0.0\\\\","native_build":true,"dependencies":[],"dev_dependency":false},{"name":"package_info_plus","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\package_info_plus-8.3.1\\\\","native_build":false,"dependencies":[],"dev_dependency":false},{"name":"path_provider_windows","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\path_provider_windows-2.3.0\\\\","native_build":false,"dependencies":[],"dev_dependency":false},{"name":"permission_handler_windows","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\permission_handler_windows-0.2.1\\\\","native_build":true,"dependencies":[],"dev_dependency":false},{"name":"shared_preferences_windows","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\shared_preferences_windows-2.4.1\\\\","native_build":false,"dependencies":["path_provider_windows"],"dev_dependency":false},{"name":"url_launcher_windows","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\url_launcher_windows-3.1.5\\\\","native_build":true,"dependencies":[],"dev_dependency":false},{"name":"window_to_front","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\window_to_front-0.0.4\\\\","native_build":true,"dependencies":[],"dev_dependency":false}],"web":[{"name":"camera_web","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\camera_web-0.3.5+4\\\\","dependencies":[],"dev_dependency":false},{"name":"connectivity_plus","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\connectivity_plus-6.1.5\\\\","dependencies":[],"dev_dependency":false},{"name":"device_info_plus","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\device_info_plus-10.1.2\\\\","dependencies":[],"dev_dependency":false},{"name":"flutter_secure_storage_web","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\flutter_secure_storage_web-1.2.1\\\\","dependencies":[],"dev_dependency":false},{"name":"flutter_web_auth_2","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\flutter_web_auth_2-5.0.3\\\\","dependencies":[],"dev_dependency":false},{"name":"geolocator_web","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\geolocator_web-4.1.4\\\\","dependencies":[],"dev_dependency":false},{"name":"image_picker_for_web","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\image_picker_for_web-3.1.1\\\\","dependencies":[],"dev_dependency":false},{"name":"package_info_plus","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\package_info_plus-8.3.1\\\\","dependencies":[],"dev_dependency":false},{"name":"permission_handler_html","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\permission_handler_html-0.1.3+5\\\\","dependencies":[],"dev_dependency":false},{"name":"shared_preferences_web","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\shared_preferences_web-2.4.3\\\\","dependencies":[],"dev_dependency":false},{"name":"url_launcher_web","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\url_launcher_web-2.4.3\\\\","dependencies":[],"dev_dependency":false}]},"dependencyGraph":[{"name":"camera","dependencies":["camera_android_camerax","camera_avfoundation","camera_web","flutter_plugin_android_lifecycle"]},{"name":"camera_android_camerax","dependencies":[]},{"name":"camera_avfoundation","dependencies":[]},{"name":"camera_web","dependencies":[]},{"name":"connectivity_plus","dependencies":[]},{"name":"desktop_webview_window","dependencies":[]},{"name":"device_info_plus","dependencies":[]},{"name":"file_selector_linux","dependencies":[]},{"name":"file_selector_macos","dependencies":[]},{"name":"file_selector_windows","dependencies":[]},{"name":"flutter_plugin_android_lifecycle","dependencies":[]},{"name":"flutter_secure_storage","dependencies":["flutter_secure_storage_linux","flutter_secure_storage_macos","flutter_secure_storage_web","flutter_secure_storage_windows"]},{"name":"flutter_secure_storage_linux","dependencies":[]},{"name":"flutter_secure_storage_macos","dependencies":[]},{"name":"flutter_secure_storage_web","dependencies":[]},{"name":"flutter_secure_storage_windows","dependencies":["path_provider"]},{"name":"flutter_web_auth_2","dependencies":["desktop_webview_window","path_provider","url_launcher","window_to_front"]},{"name":"geolocator","dependencies":["geolocator_android","geolocator_apple","geolocator_web","geolocator_windows"]},{"name":"geolocator_android","dependencies":[]},{"name":"geolocator_apple","dependencies":[]},{"name":"geolocator_web","dependencies":[]},{"name":"geolocator_windows","dependencies":[]},{"name":"image_picker","dependencies":["image_picker_android","image_picker_for_web","image_picker_ios","image_picker_linux","image_picker_macos","image_picker_windows"]},{"name":"image_picker_android","dependencies":["flutter_plugin_android_lifecycle"]},{"name":"image_picker_for_web","dependencies":[]},{"name":"image_picker_ios","dependencies":[]},{"name":"image_picker_linux","dependencies":["file_selector_linux"]},{"name":"image_picker_macos","dependencies":["file_selector_macos"]},{"name":"image_picker_windows","dependencies":["file_selector_windows"]},{"name":"jni","dependencies":[]},{"name":"jni_flutter","dependencies":["jni"]},{"name":"package_info_plus","dependencies":[]},{"name":"path_provider","dependencies":["path_provider_android","path_provider_foundation","path_provider_linux","path_provider_windows"]},{"name":"path_provider_android","dependencies":["jni","jni_flutter"]},{"name":"path_provider_foundation","dependencies":[]},{"name":"path_provider_linux","dependencies":[]},{"name":"path_provider_windows","dependencies":[]},{"name":"permission_handler","dependencies":["permission_handler_android","permission_handler_apple","permission_handler_html","permission_handler_windows"]},{"name":"permission_handler_android","dependencies":[]},{"name":"permission_handler_apple","dependencies":[]},{"name":"permission_handler_html","dependencies":[]},{"name":"permission_handler_windows","dependencies":[]},{"name":"shared_preferences","dependencies":["shared_preferences_android","shared_preferences_foundation","shared_preferences_linux","shared_preferences_web","shared_preferences_windows"]},{"name":"shared_preferences_android","dependencies":[]},{"name":"shared_preferences_foundation","dependencies":[]},{"name":"shared_preferences_linux","dependencies":["path_provider_linux"]},{"name":"shared_preferences_web","dependencies":[]},{"name":"shared_preferences_windows","dependencies":["path_provider_windows"]},{"name":"sqflite","dependencies":["sqflite_android","sqflite_darwin"]},{"name":"sqflite_android","dependencies":[]},{"name":"sqflite_darwin","dependencies":[]},{"name":"url_launcher","dependencies":["url_launcher_android","url_launcher_ios","url_launcher_linux","url_launcher_macos","url_launcher_web","url_launcher_windows"]},{"name":"url_launcher_android","dependencies":[]},{"name":"url_launcher_ios","dependencies":[]},{"name":"url_launcher_linux","dependencies":[]},{"name":"url_launcher_macos","dependencies":[]},{"name":"url_launcher_web","dependencies":[]},{"name":"url_launcher_windows","dependencies":[]},{"name":"window_to_front","dependencies":[]}],"date_created":"2026-07-01 20:52:49.079094","version":"3.44.0","swift_package_manager_enabled":{"ios":false,"macos":false}}
+{"info":"This is a generated file; do not edit or check into version control.","plugins":{"ios":[{"name":"camera_avfoundation","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\camera_avfoundation-0.9.23+2\\\\","native_build":true,"dependencies":[],"dev_dependency":false},{"name":"connectivity_plus","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\connectivity_plus-6.1.5\\\\","native_build":true,"dependencies":[],"dev_dependency":false},{"name":"device_info_plus","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\device_info_plus-10.1.2\\\\","native_build":true,"dependencies":[],"dev_dependency":false},{"name":"flutter_secure_storage","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\flutter_secure_storage-9.2.4\\\\","native_build":true,"dependencies":[],"dev_dependency":false},{"name":"flutter_web_auth_2","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\flutter_web_auth_2-5.0.3\\\\","native_build":true,"dependencies":[],"dev_dependency":false},{"name":"geolocator_apple","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\geolocator_apple-2.3.14\\\\","shared_darwin_source":true,"native_build":true,"dependencies":[],"dev_dependency":false},{"name":"image_picker_ios","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\image_picker_ios-0.8.13+6\\\\","native_build":true,"dependencies":[],"dev_dependency":false},{"name":"package_info_plus","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\package_info_plus-8.3.1\\\\","native_build":true,"dependencies":[],"dev_dependency":false},{"name":"path_provider_foundation","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\path_provider_foundation-2.6.0\\\\","native_build":false,"dependencies":[],"dev_dependency":false},{"name":"permission_handler_apple","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\permission_handler_apple-9.4.10\\\\","native_build":true,"dependencies":[],"dev_dependency":false},{"name":"shared_preferences_foundation","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\shared_preferences_foundation-2.5.6\\\\","shared_darwin_source":true,"native_build":true,"dependencies":[],"dev_dependency":false},{"name":"sqflite_darwin","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\sqflite_darwin-2.4.2\\\\","shared_darwin_source":true,"native_build":true,"dependencies":[],"dev_dependency":false},{"name":"url_launcher_ios","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\url_launcher_ios-6.4.1\\\\","native_build":true,"dependencies":[],"dev_dependency":false}],"android":[{"name":"camera_android_camerax","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\camera_android_camerax-0.6.30\\\\","native_build":true,"dependencies":[],"dev_dependency":false},{"name":"connectivity_plus","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\connectivity_plus-6.1.5\\\\","native_build":true,"dependencies":[],"dev_dependency":false},{"name":"device_info_plus","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\device_info_plus-10.1.2\\\\","native_build":true,"dependencies":[],"dev_dependency":false},{"name":"flutter_plugin_android_lifecycle","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\flutter_plugin_android_lifecycle-2.0.35\\\\","native_build":true,"dependencies":[],"dev_dependency":false},{"name":"flutter_secure_storage","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\flutter_secure_storage-9.2.4\\\\","native_build":true,"dependencies":[],"dev_dependency":false},{"name":"flutter_web_auth_2","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\flutter_web_auth_2-5.0.3\\\\","native_build":true,"dependencies":[],"dev_dependency":false},{"name":"geolocator_android","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\geolocator_android-4.6.2\\\\","native_build":true,"dependencies":[],"dev_dependency":false},{"name":"image_picker_android","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\image_picker_android-0.8.13+17\\\\","native_build":true,"dependencies":["flutter_plugin_android_lifecycle"],"dev_dependency":false},{"name":"jni","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\jni-1.0.0\\\\","native_build":true,"dependencies":[],"dev_dependency":false},{"name":"jni_flutter","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\jni_flutter-1.0.1\\\\","native_build":true,"dependencies":["jni"],"dev_dependency":false},{"name":"package_info_plus","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\package_info_plus-8.3.1\\\\","native_build":true,"dependencies":[],"dev_dependency":false},{"name":"path_provider_android","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\path_provider_android-2.3.1\\\\","native_build":false,"dependencies":["jni","jni_flutter"],"dev_dependency":false},{"name":"permission_handler_android","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\permission_handler_android-12.1.0\\\\","native_build":true,"dependencies":[],"dev_dependency":false},{"name":"shared_preferences_android","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\shared_preferences_android-2.4.23\\\\","native_build":true,"dependencies":[],"dev_dependency":false},{"name":"sqflite_android","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\sqflite_android-2.4.2+3\\\\","native_build":true,"dependencies":[],"dev_dependency":false},{"name":"url_launcher_android","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\url_launcher_android-6.3.30\\\\","native_build":true,"dependencies":[],"dev_dependency":false}],"macos":[{"name":"connectivity_plus","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\connectivity_plus-6.1.5\\\\","native_build":true,"dependencies":[],"dev_dependency":false},{"name":"desktop_webview_window","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\desktop_webview_window-0.3.0\\\\","native_build":true,"dependencies":[],"dev_dependency":false},{"name":"device_info_plus","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\device_info_plus-10.1.2\\\\","native_build":true,"dependencies":[],"dev_dependency":false},{"name":"file_selector_macos","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\file_selector_macos-0.9.5\\\\","native_build":true,"dependencies":[],"dev_dependency":false},{"name":"flutter_secure_storage_macos","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\flutter_secure_storage_macos-3.1.3\\\\","native_build":true,"dependencies":[],"dev_dependency":false},{"name":"flutter_web_auth_2","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\flutter_web_auth_2-5.0.3\\\\","native_build":true,"dependencies":["desktop_webview_window","window_to_front"],"dev_dependency":false},{"name":"geolocator_apple","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\geolocator_apple-2.3.14\\\\","shared_darwin_source":true,"native_build":true,"dependencies":[],"dev_dependency":false},{"name":"image_picker_macos","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\image_picker_macos-0.2.2+1\\\\","native_build":false,"dependencies":["file_selector_macos"],"dev_dependency":false},{"name":"package_info_plus","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\package_info_plus-8.3.1\\\\","native_build":true,"dependencies":[],"dev_dependency":false},{"name":"path_provider_foundation","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\path_provider_foundation-2.6.0\\\\","native_build":false,"dependencies":[],"dev_dependency":false},{"name":"shared_preferences_foundation","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\shared_preferences_foundation-2.5.6\\\\","shared_darwin_source":true,"native_build":true,"dependencies":[],"dev_dependency":false},{"name":"sqflite_darwin","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\sqflite_darwin-2.4.2\\\\","shared_darwin_source":true,"native_build":true,"dependencies":[],"dev_dependency":false},{"name":"url_launcher_macos","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\url_launcher_macos-3.2.5\\\\","native_build":true,"dependencies":[],"dev_dependency":false},{"name":"window_to_front","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\window_to_front-0.0.4\\\\","native_build":true,"dependencies":[],"dev_dependency":false}],"linux":[{"name":"connectivity_plus","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\connectivity_plus-6.1.5\\\\","native_build":false,"dependencies":[],"dev_dependency":false},{"name":"desktop_webview_window","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\desktop_webview_window-0.3.0\\\\","native_build":true,"dependencies":[],"dev_dependency":false},{"name":"device_info_plus","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\device_info_plus-10.1.2\\\\","native_build":false,"dependencies":[],"dev_dependency":false},{"name":"file_selector_linux","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\file_selector_linux-0.9.4\\\\","native_build":true,"dependencies":[],"dev_dependency":false},{"name":"flutter_secure_storage_linux","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\flutter_secure_storage_linux-1.2.3\\\\","native_build":true,"dependencies":[],"dev_dependency":false},{"name":"flutter_web_auth_2","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\flutter_web_auth_2-5.0.3\\\\","native_build":false,"dependencies":["desktop_webview_window","window_to_front"],"dev_dependency":false},{"name":"image_picker_linux","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\image_picker_linux-0.2.2\\\\","native_build":false,"dependencies":["file_selector_linux"],"dev_dependency":false},{"name":"jni","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\jni-1.0.0\\\\","native_build":true,"dependencies":[],"dev_dependency":false},{"name":"package_info_plus","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\package_info_plus-8.3.1\\\\","native_build":false,"dependencies":[],"dev_dependency":false},{"name":"path_provider_linux","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\path_provider_linux-2.2.2\\\\","native_build":false,"dependencies":[],"dev_dependency":false},{"name":"shared_preferences_linux","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\shared_preferences_linux-2.4.1\\\\","native_build":false,"dependencies":["path_provider_linux"],"dev_dependency":false},{"name":"url_launcher_linux","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\url_launcher_linux-3.2.2\\\\","native_build":true,"dependencies":[],"dev_dependency":false},{"name":"window_to_front","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\window_to_front-0.0.4\\\\","native_build":true,"dependencies":[],"dev_dependency":false}],"windows":[{"name":"connectivity_plus","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\connectivity_plus-6.1.5\\\\","native_build":true,"dependencies":[],"dev_dependency":false},{"name":"desktop_webview_window","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\desktop_webview_window-0.3.0\\\\","native_build":true,"dependencies":[],"dev_dependency":false},{"name":"device_info_plus","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\device_info_plus-10.1.2\\\\","native_build":false,"dependencies":[],"dev_dependency":false},{"name":"file_selector_windows","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\file_selector_windows-0.9.3+5\\\\","native_build":true,"dependencies":[],"dev_dependency":false},{"name":"flutter_secure_storage_windows","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\flutter_secure_storage_windows-3.1.2\\\\","native_build":true,"dependencies":[],"dev_dependency":false},{"name":"flutter_web_auth_2","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\flutter_web_auth_2-5.0.3\\\\","native_build":false,"dependencies":["desktop_webview_window","window_to_front"],"dev_dependency":false},{"name":"geolocator_windows","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\geolocator_windows-0.2.5\\\\","native_build":true,"dependencies":[],"dev_dependency":false},{"name":"image_picker_windows","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\image_picker_windows-0.2.2\\\\","native_build":false,"dependencies":["file_selector_windows"],"dev_dependency":false},{"name":"jni","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\jni-1.0.0\\\\","native_build":true,"dependencies":[],"dev_dependency":false},{"name":"package_info_plus","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\package_info_plus-8.3.1\\\\","native_build":false,"dependencies":[],"dev_dependency":false},{"name":"path_provider_windows","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\path_provider_windows-2.3.0\\\\","native_build":false,"dependencies":[],"dev_dependency":false},{"name":"permission_handler_windows","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\permission_handler_windows-0.2.1\\\\","native_build":true,"dependencies":[],"dev_dependency":false},{"name":"shared_preferences_windows","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\shared_preferences_windows-2.4.1\\\\","native_build":false,"dependencies":["path_provider_windows"],"dev_dependency":false},{"name":"url_launcher_windows","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\url_launcher_windows-3.1.5\\\\","native_build":true,"dependencies":[],"dev_dependency":false},{"name":"window_to_front","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\window_to_front-0.0.4\\\\","native_build":true,"dependencies":[],"dev_dependency":false}],"web":[{"name":"camera_web","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\camera_web-0.3.5+4\\\\","dependencies":[],"dev_dependency":false},{"name":"connectivity_plus","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\connectivity_plus-6.1.5\\\\","dependencies":[],"dev_dependency":false},{"name":"device_info_plus","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\device_info_plus-10.1.2\\\\","dependencies":[],"dev_dependency":false},{"name":"flutter_secure_storage_web","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\flutter_secure_storage_web-1.2.1\\\\","dependencies":[],"dev_dependency":false},{"name":"flutter_web_auth_2","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\flutter_web_auth_2-5.0.3\\\\","dependencies":[],"dev_dependency":false},{"name":"geolocator_web","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\geolocator_web-4.1.4\\\\","dependencies":[],"dev_dependency":false},{"name":"image_picker_for_web","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\image_picker_for_web-3.1.1\\\\","dependencies":[],"dev_dependency":false},{"name":"package_info_plus","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\package_info_plus-8.3.1\\\\","dependencies":[],"dev_dependency":false},{"name":"permission_handler_html","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\permission_handler_html-0.1.3+5\\\\","dependencies":[],"dev_dependency":false},{"name":"shared_preferences_web","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\shared_preferences_web-2.4.3\\\\","dependencies":[],"dev_dependency":false},{"name":"url_launcher_web","path":"C:\\\\Users\\\\andre\\\\AppData\\\\Local\\\\Pub\\\\Cache\\\\hosted\\\\pub.dev\\\\url_launcher_web-2.4.3\\\\","dependencies":[],"dev_dependency":false}]},"dependencyGraph":[{"name":"camera","dependencies":["camera_android_camerax","camera_avfoundation","camera_web","flutter_plugin_android_lifecycle"]},{"name":"camera_android_camerax","dependencies":[]},{"name":"camera_avfoundation","dependencies":[]},{"name":"camera_web","dependencies":[]},{"name":"connectivity_plus","dependencies":[]},{"name":"desktop_webview_window","dependencies":[]},{"name":"device_info_plus","dependencies":[]},{"name":"file_selector_linux","dependencies":[]},{"name":"file_selector_macos","dependencies":[]},{"name":"file_selector_windows","dependencies":[]},{"name":"flutter_plugin_android_lifecycle","dependencies":[]},{"name":"flutter_secure_storage","dependencies":["flutter_secure_storage_linux","flutter_secure_storage_macos","flutter_secure_storage_web","flutter_secure_storage_windows"]},{"name":"flutter_secure_storage_linux","dependencies":[]},{"name":"flutter_secure_storage_macos","dependencies":[]},{"name":"flutter_secure_storage_web","dependencies":[]},{"name":"flutter_secure_storage_windows","dependencies":["path_provider"]},{"name":"flutter_web_auth_2","dependencies":["desktop_webview_window","path_provider","url_launcher","window_to_front"]},{"name":"geolocator","dependencies":["geolocator_android","geolocator_apple","geolocator_web","geolocator_windows"]},{"name":"geolocator_android","dependencies":[]},{"name":"geolocator_apple","dependencies":[]},{"name":"geolocator_web","dependencies":[]},{"name":"geolocator_windows","dependencies":[]},{"name":"image_picker","dependencies":["image_picker_android","image_picker_for_web","image_picker_ios","image_picker_linux","image_picker_macos","image_picker_windows"]},{"name":"image_picker_android","dependencies":["flutter_plugin_android_lifecycle"]},{"name":"image_picker_for_web","dependencies":[]},{"name":"image_picker_ios","dependencies":[]},{"name":"image_picker_linux","dependencies":["file_selector_linux"]},{"name":"image_picker_macos","dependencies":["file_selector_macos"]},{"name":"image_picker_windows","dependencies":["file_selector_windows"]},{"name":"jni","dependencies":[]},{"name":"jni_flutter","dependencies":["jni"]},{"name":"package_info_plus","dependencies":[]},{"name":"path_provider","dependencies":["path_provider_android","path_provider_foundation","path_provider_linux","path_provider_windows"]},{"name":"path_provider_android","dependencies":["jni","jni_flutter"]},{"name":"path_provider_foundation","dependencies":[]},{"name":"path_provider_linux","dependencies":[]},{"name":"path_provider_windows","dependencies":[]},{"name":"permission_handler","dependencies":["permission_handler_android","permission_handler_apple","permission_handler_html","permission_handler_windows"]},{"name":"permission_handler_android","dependencies":[]},{"name":"permission_handler_apple","dependencies":[]},{"name":"permission_handler_html","dependencies":[]},{"name":"permission_handler_windows","dependencies":[]},{"name":"shared_preferences","dependencies":["shared_preferences_android","shared_preferences_foundation","shared_preferences_linux","shared_preferences_web","shared_preferences_windows"]},{"name":"shared_preferences_android","dependencies":[]},{"name":"shared_preferences_foundation","dependencies":[]},{"name":"shared_preferences_linux","dependencies":["path_provider_linux"]},{"name":"shared_preferences_web","dependencies":[]},{"name":"shared_preferences_windows","dependencies":["path_provider_windows"]},{"name":"sqflite","dependencies":["sqflite_android","sqflite_darwin"]},{"name":"sqflite_android","dependencies":[]},{"name":"sqflite_darwin","dependencies":[]},{"name":"url_launcher","dependencies":["url_launcher_android","url_launcher_ios","url_launcher_linux","url_launcher_macos","url_launcher_web","url_launcher_windows"]},{"name":"url_launcher_android","dependencies":[]},{"name":"url_launcher_ios","dependencies":[]},{"name":"url_launcher_linux","dependencies":[]},{"name":"url_launcher_macos","dependencies":[]},{"name":"url_launcher_web","dependencies":[]},{"name":"url_launcher_windows","dependencies":[]},{"name":"window_to_front","dependencies":[]}],"date_created":"2026-07-01 22:34:36.265894","version":"3.44.0","swift_package_manager_enabled":{"ios":false,"macos":false}}
 
           
 ================================================
@@ -1185,8 +1185,6 @@ class ImageSharpnessMetrics {
   final int width;
   final int height;
   final double variance;
-  final double edgeDensity;
-  final double worstTileVariance;
   final double effectiveThreshold;
   final String? rejectionReason;
 
@@ -1195,8 +1193,6 @@ class ImageSharpnessMetrics {
     required this.width,
     required this.height,
     required this.variance,
-    required this.edgeDensity,
-    required this.worstTileVariance,
     required this.effectiveThreshold,
     required this.rejectionReason,
   });
@@ -1208,8 +1204,6 @@ class ImageSharpnessMetrics {
         'width': width,
         'height': height,
         'variance': variance,
-        'edgeDensity': edgeDensity,
-        'worstTileVariance': worstTileVariance,
         'effectiveThreshold': effectiveThreshold,
         'rejectionReason': rejectionReason,
       };
@@ -1220,8 +1214,6 @@ class ImageSharpnessMetrics {
       width: map['width'] as int? ?? 0,
       height: map['height'] as int? ?? 0,
       variance: (map['variance'] as num?)?.toDouble() ?? -1,
-      edgeDensity: (map['edgeDensity'] as num?)?.toDouble() ?? 0,
-      worstTileVariance: (map['worstTileVariance'] as num?)?.toDouble() ?? 0,
       effectiveThreshold: (map['effectiveThreshold'] as num?)?.toDouble() ?? 0,
       rejectionReason: map['rejectionReason'] as String?,
     );
@@ -1236,8 +1228,6 @@ class ImageSharpnessMetrics {
       width: 0,
       height: 0,
       variance: -1,
-      edgeDensity: 0,
-      worstTileVariance: 0,
       effectiveThreshold: threshold,
       rejectionReason: reason ?? 'No se pudo decodificar la imagen.',
     );
@@ -1245,25 +1235,10 @@ class ImageSharpnessMetrics {
 }
 
 class ImageSharpnessValidator {
-  /// Punto de partida razonable. Ajusta SHARPNESS_THRESHOLD en tu .env
-  /// después de probar con fotos reales (ver guía de calibración al final
-  /// del archivo).
-  static const double defaultThreshold = 150.0;
+  static const double defaultThreshold = 100.0;
+  static const int _maxAnalysisSide = 800;
+  static const int _sampleStep = 3;
 
-  static const int minReadableShortSide = 700;
-  static const int _maxAnalysisSide = 1000;
-  static const int _sampleStep = 2;
-  static const int _tileGrid = 4; // cuadrícula 4x4 = 16 zonas
-  static const double _edgeThreshold = 15.0;
-  static const double _minEdgeDensity = 0.01;
-
-  /// Cuánto puede caer la peor zona respecto al umbral global antes de
-  /// considerarse "desenfoque parcial" (ej. solo una esquina del acta
-  /// enfocada, típico de fotos tomadas en ángulo o con poca profundidad
-  /// de campo).
-  static const double _minTileVarianceRatioOfThreshold = 0.35;
-
-  /// Solo para tests simples.
   static double calculateVariance(Uint8List imageBytes) {
     return analyze(imageBytes).variance;
   }
@@ -1271,12 +1246,6 @@ class ImageSharpnessValidator {
   static bool isSharp(double variance, {double threshold = defaultThreshold}) =>
       variance >= threshold;
 
-  /// Analiza la nitidez de una foto. Está envuelto por completo en
-  /// try/catch a propósito: este método corre dentro de un Isolate, y si
-  /// una excepción se escapa sin ser atrapada, el Isolate muere en
-  /// silencio sin avisar al hilo principal — la UI quedaría congelada
-  /// esperando una respuesta que nunca llega. Aquí SIEMPRE se devuelve un
-  /// resultado, incluso ante un error inesperado.
   static ImageSharpnessMetrics analyze(
     Uint8List imageBytes, {
     double threshold = defaultThreshold,
@@ -1290,60 +1259,18 @@ class ImageSharpnessValidator {
         return ImageSharpnessMetrics.undecoded(threshold: effectiveThreshold);
       }
 
-      final originalWidth = decoded.width;
-      final originalHeight = decoded.height;
-      final shortSide = math.min(originalWidth, originalHeight);
-
-      if (shortSide < minReadableShortSide) {
-        return ImageSharpnessMetrics(
-          decoded: true,
-          width: originalWidth,
-          height: originalHeight,
-          variance: 0,
-          edgeDensity: 0,
-          worstTileVariance: 0,
-          effectiveThreshold: effectiveThreshold,
-          rejectionReason:
-              'La foto tiene muy baja resolución para leer el acta. Acércate y vuelve a tomarla.',
-        );
-      }
-
       final gray = _prepareForAnalysis(decoded);
-      final width = gray.width;
-      final height = gray.height;
+      final variance = _laplacianVariance(gray);
 
-      if (width < 20 || height < 20) {
-        // Guarda defensiva: no debería ocurrir en la práctica, pero evita
-        // cualquier división o acceso fuera de rango si pasara.
-        return ImageSharpnessMetrics(
-          decoded: true,
-          width: width,
-          height: height,
-          variance: 0,
-          edgeDensity: 0,
-          worstTileVariance: 0,
-          effectiveThreshold: effectiveThreshold,
-          rejectionReason: 'No se pudo analizar la imagen correctamente.',
-        );
-      }
-
-      final global = _regionStats(gray, 0, 0, width, height);
-      final worstTile = _worstTileVariance(gray, width, height);
-
-      final rejectionReason = _rejectionReason(
-        globalVariance: global.variance,
-        worstTileVariance: worstTile,
-        edgeDensity: global.edgeDensity,
-        threshold: effectiveThreshold,
-      );
+      final rejectionReason = variance < effectiveThreshold
+          ? 'La foto se ve borrosa. Mantén el teléfono quieto y asegúrate de tener buena luz.'
+          : null;
 
       return ImageSharpnessMetrics(
         decoded: true,
-        width: originalWidth,
-        height: originalHeight,
-        variance: global.variance,
-        edgeDensity: global.edgeDensity,
-        worstTileVariance: worstTile,
+        width: decoded.width,
+        height: decoded.height,
+        variance: variance,
         effectiveThreshold: effectiveThreshold,
         rejectionReason: rejectionReason,
       );
@@ -1367,115 +1294,34 @@ class ImageSharpnessValidator {
     return img.grayscale(resized);
   }
 
-  /// Varianza del Laplaciano (medida clásica de nitidez) + densidad de
-  /// bordes sobre la región [left, top) - [right, bottom).
-  ///
-  /// IMPORTANTE: los límites se recortan con math.max/math.min en vez de
-  /// .clamp(), porque .clamp() lanza una excepción si el límite inferior
-  /// termina siendo mayor al superior (posible con imágenes de
-  /// dimensiones pequeñas o irregulares) — esa fue una causa probable del
-  /// cuelgue original.
-  static _RegionStats _regionStats(
-    img.Image gray,
-    int left,
-    int top,
-    int right,
-    int bottom,
-  ) {
-    final safeLeft = math.max(1, left);
-    final safeTop = math.max(1, top);
-    final safeRight = math.min(gray.width - 1, right);
-    final safeBottom = math.min(gray.height - 1, bottom);
-
-    if (safeRight <= safeLeft || safeBottom <= safeTop) {
-      return const _RegionStats(0, 0);
-    }
-
+  static double _laplacianVariance(img.Image gray) {
+    final width = gray.width;
+    final height = gray.height;
     var count = 0;
-    var edgeCount = 0;
     var mean = 0.0;
     var m2 = 0.0;
 
-    for (var y = safeTop; y < safeBottom; y += _sampleStep) {
-      for (var x = safeLeft; x < safeRight; x += _sampleStep) {
-        final laplacian = _laplacian(gray, x, y);
-        count++;
-        if (laplacian.abs() >= _edgeThreshold) edgeCount++;
+    for (var y = 1; y < height - 1; y += _sampleStep) {
+      for (var x = 1; x < width - 1; x += _sampleStep) {
+        final center = img.getLuminance(gray.getPixel(x, y)).toDouble();
+        final top = img.getLuminance(gray.getPixel(x, y - 1)).toDouble();
+        final bottom = img.getLuminance(gray.getPixel(x, y + 1)).toDouble();
+        final left = img.getLuminance(gray.getPixel(x - 1, y)).toDouble();
+        final right = img.getLuminance(gray.getPixel(x + 1, y)).toDouble();
+        final laplacian = top + bottom + left + right - 4 * center;
 
+        count++;
         final delta = laplacian - mean;
         mean += delta / count;
         m2 += delta * (laplacian - mean);
       }
     }
 
-    if (count == 0) return const _RegionStats(0, 0);
-    return _RegionStats(m2 / count, edgeCount / count);
-  }
-
-  /// Divide la imagen en una cuadrícula 4x4 y devuelve la MENOR varianza
-  /// entre las zonas. Detecta desenfoque parcial (ej. una esquina del
-  /// acta fuera de foco) que la varianza global podría diluir al
-  /// promediar con zonas que sí están nítidas.
-  static double _worstTileVariance(img.Image gray, int width, int height) {
-    final tileW = math.max(1, width ~/ _tileGrid);
-    final tileH = math.max(1, height ~/ _tileGrid);
-
-    double? worst;
-    for (var row = 0; row < _tileGrid; row++) {
-      for (var col = 0; col < _tileGrid; col++) {
-        final left = col * tileW;
-        final top = row * tileH;
-        final right = (col == _tileGrid - 1) ? width : left + tileW;
-        final bottom = (row == _tileGrid - 1) ? height : top + tileH;
-
-        final stats = _regionStats(gray, left, top, right, bottom);
-        if (worst == null || stats.variance < worst) {
-          worst = stats.variance;
-        }
-      }
-    }
-    return worst ?? 0;
-  }
-
-  static double _laplacian(img.Image gray, int x, int y) {
-    final center = img.getLuminance(gray.getPixel(x, y)).toDouble();
-    final top = img.getLuminance(gray.getPixel(x, y - 1)).toDouble();
-    final bottom = img.getLuminance(gray.getPixel(x, y + 1)).toDouble();
-    final left = img.getLuminance(gray.getPixel(x - 1, y)).toDouble();
-    final right = img.getLuminance(gray.getPixel(x + 1, y)).toDouble();
-    return top + bottom + left + right - 4 * center;
-  }
-
-  static String? _rejectionReason({
-    required double globalVariance,
-    required double worstTileVariance,
-    required double edgeDensity,
-    required double threshold,
-  }) {
-    if (globalVariance < threshold) {
-      return 'La foto no tiene suficiente nitidez. Mantén el teléfono quieto, '
-          'asegúrate de tener buena luz y vuelve a tomarla.';
-    }
-
-    if (worstTileVariance < threshold * _minTileVarianceRatioOfThreshold) {
-      return 'Alguna zona del acta se ve borrosa. Asegúrate de que el '
-          'documento completo esté enfocado antes de tomar la foto.';
-    }
-
-    if (edgeDensity < _minEdgeDensity) {
-      return 'La foto no muestra suficiente detalle para leer el acta. '
-          'Acércate más y usa buena iluminación.';
-    }
-
-    return null;
+    if (count == 0) return 0;
+    return m2 / count;
   }
 }
 
-class _RegionStats {
-  final double variance;
-  final double edgeDensity;
-  const _RegionStats(this.variance, this.edgeDensity);
-}
 
           
 ================================================
@@ -1517,7 +1363,12 @@ class Validators {
 
   static String? cedulaValidator(String? value) {
     if (value == null || value.trim().isEmpty) return 'Ingresa la cédula';
-    if (!validarCedula(value)) return 'Cédula inválida';
+    final cedula = value.trim();
+    if (!RegExp(r'^\d+$').hasMatch(cedula)) {
+      return 'La cédula solo debe contener números';
+    }
+    if (cedula.length != 10) return 'La cédula debe tener 10 dígitos';
+    if (!validarCedula(cedula)) return 'Cédula inválida';
     return null;
   }
 
@@ -1526,11 +1377,34 @@ class Validators {
     return null;
   }
 
+  static String? soloLetras(String? value, {String campo = 'Este campo'}) {
+    final requeridoError = requerido(value, campo: campo);
+    if (requeridoError != null) return requeridoError;
+    final text = value!.trim();
+    if (!RegExp(r"^[a-zA-ZáéíóúÁÉÍÓÚñÑüÜ\s'-]+$").hasMatch(text)) {
+      return '$campo solo debe contener letras';
+    }
+    return null;
+  }
+
   static String? enteroPositivo(String? value, {String campo = 'Valor'}) {
     if (value == null || value.isEmpty) return '$campo es obligatorio';
     final n = int.tryParse(value);
     if (n == null) return '$campo debe ser un número entero';
     if (n < 0) return '$campo no puede ser negativo';
+    return null;
+  }
+
+  static String? telefono(String? value, {String campo = 'Teléfono'}) {
+    final requeridoError = requerido(value, campo: campo);
+    if (requeridoError != null) return requeridoError;
+    final text = value!.trim();
+    if (!RegExp(r'^\d+$').hasMatch(text)) {
+      return '$campo solo debe contener números';
+    }
+    if (text.length < 7 || text.length > 10) {
+      return '$campo debe tener entre 7 y 10 dígitos';
+    }
     return null;
   }
 }
@@ -1899,7 +1773,20 @@ class AppwriteMesasDatasource {
       throw AppwriteServerException(e.message ?? 'Error al crear mesa');
     }
   }
+
+  Future<void> eliminarMesa(String mesaId) async {
+    try {
+      await _databases.deleteDocument(
+        databaseId: AppConstants.databaseId,
+        collectionId: AppConstants.colMesas,
+        documentId: mesaId,
+      );
+    } on AppwriteException catch (e) {
+      throw AppwriteServerException(e.message ?? 'Error al eliminar mesa');
+    }
+  }
 }
+
 
           
 ================================================
@@ -4632,6 +4519,7 @@ class _LoginScreenState extends ConsumerState<LoginScreen> {
                         maxLength: 10,
                         inputFormatters: [
                           FilteringTextInputFormatter.digitsOnly,
+                          LengthLimitingTextInputFormatter(10),
                         ],
                         decoration: const InputDecoration(
                           labelText: 'Cédula de identidad',
@@ -4668,7 +4556,7 @@ class _LoginScreenState extends ConsumerState<LoginScreen> {
                       const Gap(8),
 
                       // Recuperar contraseña
-  // Recuperar contraseña
+                      // Recuperar contraseña
                       Align(
                         alignment: Alignment.centerRight,
                         child: TextButton(
@@ -5187,20 +5075,40 @@ class _CrearCoordinadorScreenState
                 _cedulaCtrl, 'Cédula de identidad', Icons.badge_outlined,
                 keyboardType: TextInputType.number,
                 maxLength: 10,
-                inputFormatters: [FilteringTextInputFormatter.digitsOnly],
+                inputFormatters: [
+                  FilteringTextInputFormatter.digitsOnly,
+                  LengthLimitingTextInputFormatter(10),
+                ],
                 validator: Validators.cedulaValidator),
             const Gap(14),
             _buildField(_nombresCtrl, 'Nombres completos', Icons.person_outline,
-                validator: (v) => Validators.requerido(v, campo: 'Nombres')),
+                keyboardType: TextInputType.name,
+                inputFormatters: [
+                  FilteringTextInputFormatter.allow(
+                    RegExp(r"[a-zA-ZáéíóúÁÉÍÓÚñÑüÜ\s'-]"),
+                  ),
+                ],
+                validator: (v) => Validators.soloLetras(v, campo: 'Nombres')),
             const Gap(14),
             _buildField(
                 _apellidosCtrl, 'Apellidos completos', Icons.person_outline,
-                validator: (v) => Validators.requerido(v, campo: 'Apellidos')),
+                keyboardType: TextInputType.name,
+                inputFormatters: [
+                  FilteringTextInputFormatter.allow(
+                    RegExp(r"[a-zA-ZáéíóúÁÉÍÓÚñÑüÜ\s'-]"),
+                  ),
+                ],
+                validator: (v) => Validators.soloLetras(v, campo: 'Apellidos')),
             const Gap(14),
             _buildField(
                 _telefonoCtrl, 'Teléfono de contacto', Icons.phone_outlined,
                 keyboardType: TextInputType.phone,
-                validator: (v) => Validators.requerido(v, campo: 'Teléfono')),
+                maxLength: 10,
+                inputFormatters: [
+                  FilteringTextInputFormatter.digitsOnly,
+                  LengthLimitingTextInputFormatter(10),
+                ],
+                validator: (v) => Validators.telefono(v)),
             const Gap(14),
             _buildField(_emailCtrl, 'Correo electrónico', Icons.email_outlined,
                 keyboardType: TextInputType.emailAddress, validator: (v) {
@@ -5310,15 +5218,19 @@ class _CrearCoordinadorScreenState
 
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:flutter/services.dart';
 import 'package:gap/gap.dart';
 import 'package:control_electoral/core/theme/app_theme.dart';
 import 'package:control_electoral/core/utils/validators.dart';
+import 'package:control_electoral/domain/entities/mesa.dart';
 import 'package:control_electoral/domain/entities/recinto.dart';
+import 'package:control_electoral/providers/mesas_provider.dart';
 import 'package:control_electoral/providers/providers.dart';
 import 'package:control_electoral/providers/recintos_provider.dart';
 
 class CrearRecintoScreen extends ConsumerStatefulWidget {
-  const CrearRecintoScreen({super.key});
+  final Recinto? recinto;
+  const CrearRecintoScreen({super.key, this.recinto});
 
   @override
   ConsumerState<CrearRecintoScreen> createState() => _CrearRecintoScreenState();
@@ -5332,6 +5244,19 @@ class _CrearRecintoScreenState extends ConsumerState<CrearRecintoScreen> {
   bool _isLoading = false;
   static const String _canton = 'Rumiñahui';
 
+  bool get _modoEdicion => widget.recinto != null;
+
+  @override
+  void initState() {
+    super.initState();
+    final recinto = widget.recinto;
+    if (recinto != null) {
+      _nombreCtrl.text = recinto.nombre;
+      _parroquiaCtrl.text = recinto.parroquia;
+      _mesasCtrl.text = recinto.totalMesas.toString();
+    }
+  }
+
   @override
   void dispose() {
     _nombreCtrl.dispose();
@@ -5340,12 +5265,35 @@ class _CrearRecintoScreenState extends ConsumerState<CrearRecintoScreen> {
     super.dispose();
   }
 
-  Future<void> _crear() async {
+  Future<void> _guardar() async {
     if (!_formKey.currentState!.validate()) return;
     setState(() => _isLoading = true);
 
     final totalMesas = int.parse(_mesasCtrl.text.trim());
 
+    try {
+      if (_modoEdicion) {
+        await _actualizarRecinto(totalMesas);
+      } else {
+        await _crearRecinto(totalMesas);
+      }
+
+      if (mounted) Navigator.pop(context);
+    } catch (e) {
+      if (mounted) {
+        ScaffoldMessenger.of(context).showSnackBar(
+          SnackBar(
+              content: Text('Error: $e'), backgroundColor: AppTheme.errorColor),
+        );
+      }
+    }
+
+    if (mounted) {
+      setState(() => _isLoading = false);
+    }
+  }
+
+  Future<void> _crearRecinto(int totalMesas) async {
     final recinto = Recinto(
       id: '',
       canton: _canton,
@@ -5356,39 +5304,111 @@ class _CrearRecintoScreenState extends ConsumerState<CrearRecintoScreen> {
       activo: true,
     );
 
-    try {
-      final recintoCreado =
-          await ref.read(recintosRepositoryProvider).createRecinto(recinto);
+    final recintoCreado =
+        await ref.read(recintosRepositoryProvider).createRecinto(recinto);
 
-      // Crear las mesas del recinto automáticamente
-      for (int i = 1; i <= totalMesas; i++) {
+    // Crear las mesas del recinto automáticamente.
+    for (int i = 1; i <= totalMesas; i++) {
+      await ref.read(mesasDatasourceProvider).crearMesa(
+            recintoId: recintoCreado.id,
+            numeroJrv: i.toString().padLeft(3, '0'),
+          );
+    }
+
+    ref.invalidate(recintosProvider);
+    if (mounted) {
+      ScaffoldMessenger.of(context).showSnackBar(
+        SnackBar(
+          content: Text('Recinto creado con $totalMesas mesas'),
+          backgroundColor: AppTheme.success,
+        ),
+      );
+    }
+  }
+
+  Future<void> _actualizarRecinto(int nuevoTotalMesas) async {
+    final recintoActual = widget.recinto!;
+
+    await _ajustarMesas(recintoActual, nuevoTotalMesas);
+
+    final recintoActualizado = Recinto(
+      id: recintoActual.id,
+      canton: recintoActual.canton,
+      parroquia: _parroquiaCtrl.text.trim(),
+      nombre: _nombreCtrl.text.trim(),
+      coordinadorId: recintoActual.coordinadorId,
+      coordinadorNombre: recintoActual.coordinadorNombre,
+      totalMesas: nuevoTotalMesas,
+      mesasCompletas: recintoActual.mesasCompletas,
+      activo: recintoActual.activo,
+    );
+
+    await ref
+        .read(recintosRepositoryProvider)
+        .updateRecinto(recintoActualizado);
+
+    ref.invalidate(recintosProvider);
+    ref.invalidate(recintoDetalleProvider(recintoActual.id));
+    ref.invalidate(mesasByRecintoProvider(recintoActual.id));
+    ref.invalidate(mesasByRecintoDetalleProvider(recintoActual.id));
+
+    if (mounted) {
+      ScaffoldMessenger.of(context).showSnackBar(
+        const SnackBar(
+          content: Text('Recinto actualizado correctamente'),
+          backgroundColor: AppTheme.success,
+        ),
+      );
+    }
+  }
+
+  Future<void> _ajustarMesas(Recinto recinto, int nuevoTotalMesas) async {
+    final totalActual = recinto.totalMesas;
+    if (nuevoTotalMesas == totalActual) return;
+
+    if (nuevoTotalMesas > totalActual) {
+      for (int i = totalActual + 1; i <= nuevoTotalMesas; i++) {
         await ref.read(mesasDatasourceProvider).crearMesa(
-              recintoId: recintoCreado.id,
+              recintoId: recinto.id,
               numeroJrv: i.toString().padLeft(3, '0'),
             );
       }
+      return;
+    }
 
-      ref.invalidate(recintosProvider);
-      if (mounted) {
-        ScaffoldMessenger.of(context).showSnackBar(
-          SnackBar(
-            content: Text(
-                'Recinto creado con $totalMesas mesas'),
-            backgroundColor: AppTheme.success,
-          ),
+    final mesas =
+        await ref.read(mesasRepositoryProvider).getMesasByRecinto(recinto.id);
+    final sobrantes = mesas.where((mesa) {
+      final numero = int.tryParse(mesa.numeroJrv);
+      return numero != null && numero > nuevoTotalMesas;
+    }).toList()
+      ..sort((a, b) => _numeroMesa(a).compareTo(_numeroMesa(b)));
+
+    for (final mesa in sobrantes) {
+      if (mesa.tieneVeedor) {
+        throw Exception(
+          'No se puede reducir a $nuevoTotalMesas mesas porque la JRV '
+          '${mesa.numeroJrv} ya tiene veedor asignado.',
         );
-        Navigator.pop(context);
       }
-    } catch (e) {
-      if (mounted) {
-        ScaffoldMessenger.of(context).showSnackBar(
-          SnackBar(
-              content: Text('Error: $e'),
-              backgroundColor: AppTheme.errorColor),
+
+      final actas =
+          await ref.read(actasRepositoryProvider).getActasByMesa(mesa.id);
+      if (actas.isNotEmpty) {
+        throw Exception(
+          'No se puede reducir a $nuevoTotalMesas mesas porque la JRV '
+          '${mesa.numeroJrv} ya tiene información registrada.',
         );
       }
     }
-    setState(() => _isLoading = false);
+
+    for (final mesa in sobrantes) {
+      await ref.read(mesasDatasourceProvider).eliminarMesa(mesa.id);
+    }
+  }
+
+  int _numeroMesa(Mesa mesa) {
+    return int.tryParse(mesa.numeroJrv) ?? 0;
   }
 
   @override
@@ -5396,13 +5416,16 @@ class _CrearRecintoScreenState extends ConsumerState<CrearRecintoScreen> {
     return Scaffold(
       appBar: AppBar(
         backgroundColor: AppTheme.provincialColor,
-        title: const Text('Nuevo Recinto Electoral'),
+        title: Text(
+          _modoEdicion ? 'Editar Recinto Electoral' : 'Nuevo Recinto Electoral',
+        ),
       ),
       body: SingleChildScrollView(
         padding: const EdgeInsets.all(20),
         child: Form(
           key: _formKey,
-          child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+          child:
+              Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
             TextFormField(
               initialValue: _canton,
               readOnly: true,
@@ -5414,11 +5437,17 @@ class _CrearRecintoScreenState extends ConsumerState<CrearRecintoScreen> {
             const Gap(14),
             TextFormField(
               controller: _parroquiaCtrl,
+              textCapitalization: TextCapitalization.words,
+              inputFormatters: [
+                FilteringTextInputFormatter.allow(
+                  RegExp(r"[a-zA-ZáéíóúÁÉÍÓÚñÑüÜ\s'-]"),
+                ),
+              ],
               decoration: const InputDecoration(
                 labelText: 'Parroquia',
                 prefixIcon: Icon(Icons.location_on_outlined),
               ),
-              validator: (v) => Validators.requerido(v, campo: 'Parroquia'),
+              validator: (v) => Validators.soloLetras(v, campo: 'Parroquia'),
             ),
             const Gap(14),
             TextFormField(
@@ -5435,13 +5464,18 @@ class _CrearRecintoScreenState extends ConsumerState<CrearRecintoScreen> {
             TextFormField(
               controller: _mesasCtrl,
               keyboardType: TextInputType.number,
+              inputFormatters: [
+                FilteringTextInputFormatter.digitsOnly,
+                LengthLimitingTextInputFormatter(2),
+              ],
               decoration: const InputDecoration(
                 labelText: 'Número de JRV (mesas)',
                 prefixIcon: Icon(Icons.table_restaurant_outlined),
                 hintText: 'Ej: 5',
               ),
               validator: (v) {
-                final err = Validators.enteroPositivo(v, campo: 'Número de mesas');
+                final err =
+                    Validators.enteroPositivo(v, campo: 'Número de mesas');
                 if (err != null) return err;
                 final n = int.parse(v!);
                 if (n < 1) return 'Debe tener al menos 1 mesa';
@@ -5456,15 +5490,17 @@ class _CrearRecintoScreenState extends ConsumerState<CrearRecintoScreen> {
               child: ElevatedButton.icon(
                 style: ElevatedButton.styleFrom(
                     backgroundColor: AppTheme.provincialColor),
-                onPressed: _isLoading ? null : _crear,
+                onPressed: _isLoading ? null : _guardar,
                 icon: _isLoading
                     ? const SizedBox(
                         width: 18,
                         height: 18,
                         child: CircularProgressIndicator(
                             color: Colors.white, strokeWidth: 2))
-                    : const Icon(Icons.add_location_outlined),
-                label: const Text('Crear recinto'),
+                    : Icon(_modoEdicion
+                        ? Icons.save_outlined
+                        : Icons.add_location_outlined),
+                label: Text(_modoEdicion ? 'Guardar cambios' : 'Crear recinto'),
               ),
             ),
           ]),
@@ -5473,6 +5509,7 @@ class _CrearRecintoScreenState extends ConsumerState<CrearRecintoScreen> {
     );
   }
 }
+
 
           
 ================================================
@@ -6064,12 +6101,12 @@ class _ResumenProgress extends StatelessWidget {
   }
 }
 
-class _RecintoCard extends StatelessWidget {
+class _RecintoCard extends ConsumerWidget {
   final Recinto recinto;
   const _RecintoCard({required this.recinto});
 
   @override
-  Widget build(BuildContext context) {
+  Widget build(BuildContext context, WidgetRef ref) {
     final completo =
         recinto.mesasCompletas == recinto.totalMesas && recinto.totalMesas > 0;
 
@@ -6115,6 +6152,21 @@ class _RecintoCard extends StatelessWidget {
                         fontWeight: FontWeight.w600,
                       ),
                     ),
+                  ),
+                  IconButton(
+                    icon: const Icon(Icons.edit_outlined),
+                    tooltip: 'Editar recinto',
+                    onPressed: () => Navigator.push(
+                      context,
+                      MaterialPageRoute(
+                        builder: (_) => CrearRecintoScreen(recinto: recinto),
+                      ),
+                    ).then((_) {
+                      ref.invalidate(recintosProvider);
+                      ref.invalidate(recintoDetalleProvider(recinto.id));
+                      ref.invalidate(mesasByRecintoProvider(recinto.id));
+                      ref.invalidate(mesasByRecintoDetalleProvider(recinto.id));
+                    }),
                   ),
                 ],
               ),
@@ -6237,6 +6289,28 @@ class ProvincialRecintoDetalle extends ConsumerWidget {
                     const Gap(4),
                     Text(
                       '${recinto.mesasCompletas}/${recinto.totalMesas} mesas completadas',
+                    ),
+                    const Gap(12),
+                    Align(
+                      alignment: Alignment.centerLeft,
+                      child: OutlinedButton.icon(
+                        icon: const Icon(Icons.edit_outlined),
+                        label: const Text('Editar recinto'),
+                        onPressed: () => Navigator.push(
+                          context,
+                          MaterialPageRoute(
+                            builder: (_) =>
+                                CrearRecintoScreen(recinto: recinto),
+                          ),
+                        ).then((_) {
+                          ref.invalidate(recintosProvider);
+                          ref.invalidate(recintoDetalleProvider(recinto.id));
+                          ref.invalidate(
+                              mesasByRecintoProvider(recinto.id));
+                          ref.invalidate(
+                              mesasByRecintoDetalleProvider(recinto.id));
+                        }),
+                      ),
                     ),
                   ],
                 ),
@@ -6366,6 +6440,7 @@ class _ActaInfoRow extends StatelessWidget {
     );
   }
 }
+
 
           
 ================================================
@@ -6504,19 +6579,39 @@ class _CrearVeedorScreenState extends ConsumerState<CrearVeedorScreen> {
                 _cedulaCtrl, 'Cédula de identidad', Icons.badge_outlined,
                 keyboardType: TextInputType.number,
                 maxLength: 10,
-                inputFormatters: [FilteringTextInputFormatter.digitsOnly],
+                inputFormatters: [
+                  FilteringTextInputFormatter.digitsOnly,
+                  LengthLimitingTextInputFormatter(10),
+                ],
                 validator: Validators.cedulaValidator),
             const Gap(14),
             _buildField(_nombresCtrl, 'Nombres completos', Icons.person_outline,
-                validator: (v) => Validators.requerido(v, campo: 'Nombres')),
+                keyboardType: TextInputType.name,
+                inputFormatters: [
+                  FilteringTextInputFormatter.allow(
+                    RegExp(r"[a-zA-ZáéíóúÁÉÍÓÚñÑüÜ\s'-]"),
+                  ),
+                ],
+                validator: (v) => Validators.soloLetras(v, campo: 'Nombres')),
             const Gap(14),
             _buildField(
                 _apellidosCtrl, 'Apellidos completos', Icons.person_outline,
-                validator: (v) => Validators.requerido(v, campo: 'Apellidos')),
+                keyboardType: TextInputType.name,
+                inputFormatters: [
+                  FilteringTextInputFormatter.allow(
+                    RegExp(r"[a-zA-ZáéíóúÁÉÍÓÚñÑüÜ\s'-]"),
+                  ),
+                ],
+                validator: (v) => Validators.soloLetras(v, campo: 'Apellidos')),
             const Gap(14),
             _buildField(_telefonoCtrl, 'Teléfono', Icons.phone_outlined,
                 keyboardType: TextInputType.phone,
-                validator: (v) => Validators.requerido(v, campo: 'Teléfono')),
+                maxLength: 10,
+                inputFormatters: [
+                  FilteringTextInputFormatter.digitsOnly,
+                  LengthLimitingTextInputFormatter(10),
+                ],
+                validator: (v) => Validators.telefono(v)),
             const Gap(14),
             _buildField(_emailCtrl, 'Correo electrónico', Icons.email_outlined,
                 keyboardType: TextInputType.emailAddress, validator: (v) {
@@ -7159,6 +7254,7 @@ import 'dart:io';
 import 'package:camera/camera.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:flutter/services.dart';
 import 'package:gap/gap.dart';
 import 'package:control_electoral/core/theme/app_theme.dart';
 import 'package:control_electoral/core/utils/gps_helper.dart';
@@ -7654,6 +7750,10 @@ class _CampoVotos extends StatelessWidget {
     return TextFormField(
       controller: controller,
       keyboardType: TextInputType.number,
+      inputFormatters: [
+        FilteringTextInputFormatter.digitsOnly,
+        LengthLimitingTextInputFormatter(5),
+      ],
       decoration: InputDecoration(
         labelText: label,
         prefixIcon: Icon(icon),
@@ -7682,6 +7782,10 @@ class _CampoVotosOrg extends StatelessWidget {
     return TextFormField(
       controller: controller,
       keyboardType: TextInputType.number,
+      inputFormatters: [
+        FilteringTextInputFormatter.digitsOnly,
+        LengthLimitingTextInputFormatter(5),
+      ],
       decoration: InputDecoration(
         labelText: 'Lista ${org.numeroLista} — ${org.nombre}',
         helperText: candidato.isNotEmpty ? 'Candidato: $candidato' : null,
@@ -8588,6 +8692,33 @@ void main() {
       expect(Validators.validarCedula('1760034065'), isFalse);
       expect(Validators.validarCedula('1710034064'), isFalse);
       expect(Validators.validarCedula('2222222222'), isFalse);
+    });
+  });
+
+  group('Validators de formularios', () {
+    test('cedulaValidator muestra errores específicos', () {
+      expect(Validators.cedulaValidator('171003406'),
+          'La cédula debe tener 10 dígitos');
+      expect(Validators.cedulaValidator('17100340655'),
+          'La cédula debe tener 10 dígitos');
+      expect(Validators.cedulaValidator('171003406A'),
+          'La cédula solo debe contener números');
+    });
+
+    test('soloLetras rechaza números en nombres', () {
+      expect(Validators.soloLetras('Juan Carlos', campo: 'Nombres'), isNull);
+      expect(
+        Validators.soloLetras('Juan 2', campo: 'Nombres'),
+        'Nombres solo debe contener letras',
+      );
+    });
+
+    test('telefono acepta solo números y longitud razonable', () {
+      expect(Validators.telefono('0991234567'), isNull);
+      expect(Validators.telefono('099ABC4567'),
+          'Teléfono solo debe contener números');
+      expect(Validators.telefono('123'),
+          'Teléfono debe tener entre 7 y 10 dígitos');
     });
   });
 }

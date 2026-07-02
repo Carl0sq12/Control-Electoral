@@ -26,16 +26,18 @@ import 'package:control_electoral/domain/usecases/sync_offline_usecase.dart';
 import 'package:control_electoral/domain/usecases/crear_usuario_usecase.dart';
 
 // ── Datasources ──────────────────────────────────────────────────────────
-final authDatasourceProvider         = Provider((_) => AuthDatasource());
-final actasDatasourceProvider        = Provider((_) => ActasDatasource());
-final mesasDatasourceProvider        = Provider((_) => AppwriteMesasDatasource());
-final recintosDatasourceProvider     = Provider((_) => AppwriteRecintosDatasource());
-final localDbProvider                = Provider((_) => LocalDbDatasource());
-final organizacionesDatasourceProvider = Provider((_) => OrganizacionesDatasource());
+final authDatasourceProvider = Provider((_) => AuthDatasource());
+final actasDatasourceProvider = Provider((_) => ActasDatasource());
+final mesasDatasourceProvider = Provider((_) => AppwriteMesasDatasource());
+final recintosDatasourceProvider =
+    Provider((_) => AppwriteRecintosDatasource());
+final localDbProvider = Provider((_) => LocalDbDatasource());
+final organizacionesDatasourceProvider =
+    Provider((_) => OrganizacionesDatasource());
 
 // ── Repositorios ─────────────────────────────────────────────────────────
 final authRepositoryProvider = Provider<AuthRepository>(
-  (ref) => AuthRepositoryImpl(ref.read(authDatasourceProvider)));
+    (ref) => AuthRepositoryImpl(ref.read(authDatasourceProvider)));
 
 final actasRepositoryProvider = Provider<ActasRepository>(
   (ref) => ActasRepositoryImpl(
@@ -47,25 +49,38 @@ final actasRepositoryProvider = Provider<ActasRepository>(
 );
 
 final mesasRepositoryProvider = Provider<MesasRepository>(
-  (ref) => MesasRepositoryImpl(ref.read(mesasDatasourceProvider)));
+  (ref) => MesasRepositoryImpl(
+    ref.read(mesasDatasourceProvider),
+    ref.read(localDbProvider),
+  ),
+);
 
 final recintosRepositoryProvider = Provider<RecintosRepository>(
-  (ref) => RecintosRepositoryImpl(ref.read(recintosDatasourceProvider)));
+    (ref) => RecintosRepositoryImpl(ref.read(recintosDatasourceProvider)));
 
-final usersRepositoryProvider = Provider<UsersRepository>(
-  (_) => UsersRepositoryImpl());
+final usersRepositoryProvider =
+    Provider<UsersRepository>((_) => UsersRepositoryImpl());
 
 final organizacionesRepositoryProvider = Provider<OrganizacionesRepository>(
-  (ref) => OrganizacionesRepositoryImpl(ref.read(organizacionesDatasourceProvider)));
+  (ref) => OrganizacionesRepositoryImpl(
+    ref.read(organizacionesDatasourceProvider),
+    ref.read(localDbProvider),
+  ),
+);
 
 // ── Use Cases ─────────────────────────────────────────────────────────────
-final loginUseCaseProvider          = Provider((ref) => LoginUseCase(ref.read(authRepositoryProvider)));
-final changePasswordUseCaseProvider = Provider((ref) => ChangePasswordUseCase(ref.read(authRepositoryProvider)));
-final registrarActaUseCaseProvider  = Provider((ref) => RegistrarActaUseCase(
+final loginUseCaseProvider =
+    Provider((ref) => LoginUseCase(ref.read(authRepositoryProvider)));
+final changePasswordUseCaseProvider =
+    Provider((ref) => ChangePasswordUseCase(ref.read(authRepositoryProvider)));
+final registrarActaUseCaseProvider = Provider((ref) => RegistrarActaUseCase(
       ref.read(actasRepositoryProvider),
       ref.read(localDbProvider),
     ));
 final validarNitidezUseCaseProvider = Provider((_) => ValidarNitidezUseCase());
-final validarVotosUseCaseProvider   = Provider((_) => const ValidarVotosUseCase());
-final syncOfflineUseCaseProvider    = Provider((ref) => SyncOfflineUseCase(ref.read(actasRepositoryProvider)));
-final crearUsuarioUseCaseProvider   = Provider((ref) => CrearUsuarioUseCase(ref.read(usersRepositoryProvider)));
+final validarVotosUseCaseProvider =
+    Provider((_) => const ValidarVotosUseCase());
+final syncOfflineUseCaseProvider =
+    Provider((ref) => SyncOfflineUseCase(ref.read(actasRepositoryProvider)));
+final crearUsuarioUseCaseProvider =
+    Provider((ref) => CrearUsuarioUseCase(ref.read(usersRepositoryProvider)));
